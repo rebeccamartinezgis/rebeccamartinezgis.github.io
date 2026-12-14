@@ -1,0 +1,357 @@
+/* =========================================================
+   Rebecca Martinez – GIS Portfolio
+   Earthy agriculture / ecology theme
+   ========================================================= */
+
+/* ---------- Colour palette (change these to restyle the whole site) ---------- */
+:root {
+  --soil:      #4a3b2f;  /* dark brown: headings, footer */
+  --bark:      #6b5443;  /* medium brown: body text accents */
+  --moss:      #4f6b3a;  /* deep green: primary buttons, links */
+  --moss-dark: #3d542c;  /* hover green */
+  --sage:      #a3b18a;  /* soft green: tags, borders */
+  --wheat:     #d9c39a;  /* golden: highlights */
+  --clay:      #b5654a;  /* terracotta: small accents */
+  --cream:     #f6f1e6;  /* page background */
+  --linen:     #ece4d3;  /* tinted section background */
+  --white:     #fffdf8;  /* cards */
+  --text:      #2f2a24;  /* main text */
+
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+  --radius: 12px;
+  --shadow: 0 2px 12px rgba(74, 59, 47, 0.10);
+}
+
+/* ---------- Basics ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--cream);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--soil);
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+h3 { font-size: 1.2rem; }
+
+a { color: var(--moss); }
+a:hover { color: var(--moss-dark); }
+
+img { max-width: 100%; display: block; }
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.section { padding: 5rem 0; }
+.section-tinted { background: var(--linen); }
+.section-intro { color: var(--bark); margin-bottom: 2rem; max-width: 60ch; }
+
+/* ---------- Navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(246, 241, 230, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--linen);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--soil);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--bark);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--moss); }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0 6rem;
+  background: linear-gradient(160deg, var(--cream) 0%, var(--linen) 100%);
+}
+
+.contours {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.contours path {
+  fill: none;
+  stroke: var(--sage);
+  stroke-width: 1.5;
+  opacity: 0.45;
+}
+
+.hero-content { position: relative; }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--clay);
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  margin-bottom: 1.25rem;
+}
+
+.hero-text {
+  max-width: 55ch;
+  font-size: 1.15rem;
+  color: var(--bark);
+}
+
+.hero-buttons { margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn-primary { background: var(--moss); color: var(--white); }
+.btn-primary:hover { background: var(--moss-dark); color: var(--white); }
+
+.btn-secondary {
+  border: 2px solid var(--moss);
+  color: var(--moss);
+  background: transparent;
+}
+.btn-secondary:hover { background: var(--moss); color: var(--white); }
+
+/* ---------- About ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.fact-card {
+  background: var(--white);
+  border-left: 5px solid var(--wheat);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+}
+
+.fact-card ul { list-style: none; padding: 0; margin: 0; }
+.fact-card li { margin-bottom: 1rem; }
+.fact-card span {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clay);
+  font-weight: 600;
+}
+
+/* ---------- Projects ---------- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.project-card:hover { transform: translateY(-4px); }
+
+.project-image {
+  height: 190px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Grey-green box shown until you add a real image */
+.placeholder-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(45deg, var(--sage), var(--sage) 10px, #b2bf9b 10px, #b2bf9b 20px);
+  color: var(--soil);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.project-body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
+
+.project-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clay);
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.project-link { margin-top: auto; font-weight: 600; text-decoration: none; }
+
+/* ---------- Tags ---------- */
+.tags {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tags li {
+  background: #e3e8d6;
+  color: var(--moss-dark);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ---------- Map ---------- */
+.map-box {
+  height: 480px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 3px solid var(--white);
+}
+
+/* ---------- Experience timeline ---------- */
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 3px solid var(--sage);
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 2rem 2rem;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 0.35rem;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--wheat);
+  border: 3px solid var(--moss);
+}
+
+.timeline-date {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--clay);
+}
+
+.timeline h3 { margin: 0.2rem 0 0.4rem; }
+.timeline p { margin: 0; }
+
+/* ---------- Skills ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+/* ---------- Contact ---------- */
+.contact { background: var(--moss); }
+.contact h2 { color: var(--white); }
+.contact p { color: #e3e8d6; }
+.contact-inner { text-align: center; }
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.contact .btn-primary { background: var(--wheat); color: var(--soil); }
+.contact .btn-primary:hover { background: var(--white); color: var(--soil); }
+.contact .btn-secondary { border-color: var(--cream); color: var(--cream); }
+.contact .btn-secondary:hover { background: var(--cream); color: var(--moss-dark); }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--soil);
+  color: var(--linen);
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+.site-footer p { margin: 0; }
+
+/* ---------- Phones and small screens ---------- */
+@media (max-width: 760px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .nav { justify-content: center; }
+  .nav-links { justify-content: center; gap: 1rem; }
+  .section { padding: 3.5rem 0; }
+  .hero { padding: 4.5rem 0 4rem; }
+  .map-box { height: 360px; }
+}

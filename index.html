@@ -1,1 +1,275 @@
-<h1>Rebecca Martinez</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebecca Martinez | GIS Portfolio</title>
+  <meta name="description" content="GIS portfolio of Rebecca Martinez: agriculture, ecology and spatial analysis.">
+
+  <!-- Fonts: Fraunces for headings, Source Sans 3 for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Leaflet (web map library) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Your styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="nav-logo">Rebecca Martinez</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#map">Map</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <!-- Decorative contour lines (a nod to topographic maps) -->
+      <svg class="contours" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 300 C150 250 250 340 420 290 S700 220 820 260" />
+        <path d="M-20 260 C140 210 260 300 420 250 S690 180 820 220" />
+        <path d="M-20 220 C130 170 270 260 420 210 S680 140 820 180" />
+        <path d="M-20 180 C120 130 280 220 420 170 S670 100 820 140" />
+        <path d="M-20 140 C110 90 290 180 420 130 S660 60 820 100" />
+        <path d="M-20 100 C100 50 300 140 420 90 S650 20 820 60" />
+      </svg>
+
+      <div class="container hero-content">
+        <p class="eyebrow">GIS · Plant Science · Agriculture &amp; Ecology</p>
+        <h1>Mapping the ground<br>where food grows.</h1>
+        <p class="hero-text">
+          I'm Rebecca (Bec) Martinez, a plant scientist and GIS student at BCIT.
+          I use spatial analysis to understand agricultural landscapes, from
+          flood impacts on farmland to field-scale research trials.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="resume.pdf" class="btn btn-secondary">Download résumé</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>
+            I hold an Honours BSc in Plant Science from the University of Guelph and
+            am completing an Advanced Diploma in Geographic Information Systems at BCIT.
+            Before GIS, I spent several years in agriculture as a farm hand, grower and
+            research assistant, designing field trials, collecting data and turning results
+            into decisions.
+          </p>
+          <p>
+            Now I bring that field experience to spatial data. I'm especially interested in
+            agriculture, food systems, ecological restoration and conservation, and in
+            making research easy to understand through clear maps and stories.
+          </p>
+        </div>
+        <aside class="fact-card">
+          <h3>At a glance</h3>
+          <ul>
+            <li><span>Based in</span> Vancouver, BC</li>
+            <li><span>Education</span> BCIT Adv. Diploma in GIS (2027)<br>BSc Plant Science, U of Guelph</li>
+            <li><span>Focus</span> Agriculture, ecology, food systems</li>
+            <li><span>Tools</span> ArcGIS Pro, QGIS, Python</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <h2>Featured projects</h2>
+        <p class="section-intro">A selection of GIS and agricultural research work.</p>
+
+        <div class="project-grid">
+
+          <!-- Project card: copy this whole <article> block to add a new project -->
+          <article class="project-card">
+            <div class="project-image placeholder-img">Add a map image here</div>
+            <div class="project-body">
+              <p class="project-label">Applied research · In progress</p>
+              <h3>Sumas Prairie 2021 Flood and Farmland</h3>
+              <p>
+                Mapping the extent, duration and depth of the November 2021 flood, crop
+                exposure in the Agricultural Land Reserve, crop recovery from 2022 to 2024,
+                and re-flood scenarios for the former Sumas Lake.
+              </p>
+              <ul class="tags">
+                <li>Flood mapping</li><li>Remote sensing</li><li>ALR</li><li>StoryMap</li>
+              </ul>
+              <a href="#" class="project-link">Read more →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image placeholder-img">Add a photo or chart here</div>
+            <div class="project-body">
+              <p class="project-label">Agricultural research · Living Earth Farm</p>
+              <h3>Crop Disease Treatment Trial</h3>
+              <p>
+                Designed and managed a research trial on a disease affecting the farm's
+                highest-value crop. Testing treatments and tracking disease rates and yield
+                identified a solution that cut losses by 50%.
+              </p>
+              <ul class="tags">
+                <li>Experimental design</li><li>Data analysis</li><li>Vertical farming</li>
+              </ul>
+              <a href="#" class="project-link">Read more →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image placeholder-img">Add a photo or chart here</div>
+            <div class="project-body">
+              <p class="project-label">Field research · Fresh City Farms &amp; EFAO</p>
+              <h3>Small-Plot Crop Management Trial</h3>
+              <p>
+                Worked with the farm team and the Ecological Farmers Association of Ontario
+                on a small-plot trial to improve management of the farm's highest-yielding crop.
+                Wrote the report and presented the results at a conference.
+              </p>
+              <ul class="tags">
+                <li>Field trials</li><li>Reporting</li><li>Knowledge sharing</li>
+              </ul>
+              <a href="#" class="project-link">Read more →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image placeholder-img">Add a map image here</div>
+            <div class="project-body">
+              <p class="project-label">BCIT coursework</p>
+              <h3>Course Project Title</h3>
+              <p>
+                Placeholder: describe a GIS course project here. Explain the question,
+                the data you used, your methods, and what the map showed.
+              </p>
+              <ul class="tags">
+                <li>Tag one</li><li>Tag two</li>
+              </ul>
+              <a href="#" class="project-link">Read more →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WEB MAP ========== -->
+    <section id="map" class="section">
+      <div class="container">
+        <h2>Explore the map</h2>
+        <p class="section-intro">
+          An interactive web map built with Leaflet. Click the markers to learn about
+          each place. <em>(Sample data: swap in your own GeoJSON layers.)</em>
+        </p>
+        <div id="leaflet-map" class="map-box" role="region" aria-label="Interactive project map"></div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section section-tinted">
+      <div class="container">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-date">2027</p>
+            <h3>GIS Practicum · Ausenco (Geomatics)</h3>
+            <p>Upcoming practicum with Ausenco's geomatics team for my BCIT diploma.</p>
+          </li>
+          <li>
+            <p class="timeline-date">Feb – Jun 2026</p>
+            <h3>Greenhouse Technician Assistant · Backyard Urban Farm Company</h3>
+            <p>Greenhouse growing and operations in Etobicoke, ON.</p>
+          </li>
+          <li>
+            <p class="timeline-date">Nov 2022 – Sep 2024</p>
+            <h3>Assistant Grower &amp; Orders Administration · Living Earth Farm</h3>
+            <p>Vertical farm production, order management and a disease treatment trial that cut losses by 50%.</p>
+          </li>
+          <li>
+            <p class="timeline-date">Apr 2022 – Oct 2023</p>
+            <h3>Farm Hand &amp; Farm Research Assistant · Fresh City Farms</h3>
+            <p>Field production and a small-plot research trial with the EFAO, including a report and conference presentation.</p>
+          </li>
+          <li>
+            <p class="timeline-date">Sep 2021 – Apr 2022</p>
+            <h3>Laboratory Research Assistant · University of Guelph</h3>
+            <p>Maintained a fertilizer trial, collected samples and analyzed root data with WinRhizo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h3>GIS &amp; mapping</h3>
+            <ul class="tags">
+              <li>ArcGIS Pro</li><li>QGIS</li><li>ArcGIS Online</li><li>StoryMaps</li>
+              <li>Cartography</li><li>Spatial analysis</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Data &amp; code</h3>
+            <ul class="tags">
+              <li>Python</li><li>HTML/CSS</li><li>Leaflet</li><li>Excel</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Science &amp; field</h3>
+            <ul class="tags">
+              <li>Experimental design</li><li>Field data collection</li>
+              <li>Crop science</li><li>Report writing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2>Let's connect</h2>
+        <p>I'm open to GIS roles and collaborations in agriculture, ecology and food systems.</p>
+        <div class="contact-links">
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Email me</a>
+          <a href="https://www.linkedin.com/in/your-profile" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/rebeccamartinezgis" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Rebecca Martinez · Built with HTML, CSS and Leaflet · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Leaflet library, then your map script -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

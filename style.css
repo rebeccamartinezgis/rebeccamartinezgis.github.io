@@ -298,7 +298,7 @@ img { max-width: 100%; display: block; }
   width: 17px;
   height: 17px;
   border-radius: 50%;
-  background: var(--wheat);
+  background: var(--clay);
   border: 3px solid var(--moss);
 }
 
